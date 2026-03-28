@@ -1,0 +1,7 @@
+<svg width="200" height="200" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" fill="black"/>
+  <!-- The "NV" Slice Logo -->
+  <path d="M100 100V400H180V250L320 400H400V100H320V250L180 100H100Z" fill="white" fill-opacity="0.9"/>
+  <path d="M150 450L450 50" stroke="black" stroke-width="30" stroke-linecap="round"/>
+  <path d="M150 450L450 50" stroke="white" stroke-width="10" stroke-linecap="round"/>
+</svg>
